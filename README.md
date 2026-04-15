@@ -38,8 +38,14 @@ main.py
 - **Abstracción:** clases que representan entidades reales
 - **Herencia:** (si implementaste tipos de pago o tratamientos)
 - **Polimorfismo:** diferentes comportamientos según el método de pago
+- 
+### Ejemplo aplicado
 
-## ▶️ Ejecución
+- La clase `Consulta` contiene múltiples `Tratamiento` (composición)
+- Se usa polimorfismo en la clase `Pago` para permitir distintos métodos de pago
+- Cada entidad (Cliente, Mascota, Veterinario) está modelada como una clase independiente
+
+##  Ejecución >>
 
 ```bash
 python main.py
