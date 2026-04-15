@@ -19,10 +19,6 @@ Este sistema simula la gestión básica de un hospital veterinario, incluyendo:
 - Cálculo de costos
 - Manejo de métodos de pago
   
-## 🖼️ Ejecución del sistema
-
-![Ejecución](ejecucion.png)
-
 ## Funcionalidades
 
 - Se crea un cliente
