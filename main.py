@@ -6,14 +6,14 @@ class Persona(ABC):
         self.documento = documento
 
     @abstractmethod
-    def mostrar_rol(self): pass 
+    def mostrar_cliente(self): pass 
 # Herencia: Veterinario es una Persona con especialidad
 class Veterinario(Persona):
     def __init__(self, nombre, documento, especialidad):
         super().__init__(nombre, documento)
         self.especialidad = especialidad
 
-    def mostrar_rol(self):
+    def mostrar_cliente(self):
         return f"{self.nombre} - Veterinario en {self.especialidad}"
 
     def atender_mascota(self, mascota):
@@ -21,7 +21,7 @@ class Veterinario(Persona):
 
 # Herencia: Recepcionista es una Persona simple
 class Recepcionista(Persona):
-    def mostrar_rol(self):
+    def mostrar_cliente(self):
         return f"{self.nombre} - Recepcionista"
 
 # Herencia
@@ -31,7 +31,7 @@ class Cliente(Persona):
         self.telefono = telefono
         self.mascotas = []  # Agregación: 
 
-    def mostrar_rol(self):
+    def mostrar_cliente(self):
         return f"{self.nombre} - Cliente"
 
     def agregar_mascota(self, mascota):
