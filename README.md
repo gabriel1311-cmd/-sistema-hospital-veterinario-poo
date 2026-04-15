@@ -1,4 +1,4 @@
-# 🐾 Sistema de Gestión de Hospital Veterinario
+#  Sistema de Gestión de Hospital Veterinario
 
 Proyecto desarrollado en Python aplicando Programación Orientada a Objetos (POO).
 
@@ -8,7 +8,7 @@ Proyecto desarrollado en Python aplicando Programación Orientada a Objetos (POO
 - Richard Camilo Narváez Armero
 - Gabriel Blanco
 
-## 📌 Descripción
+##  Descripción
 
 Este sistema simula la gestión básica de un hospital veterinario, incluyendo:
 - Registro de clientes
@@ -19,7 +19,7 @@ Este sistema simula la gestión básica de un hospital veterinario, incluyendo:
 - Cálculo de costos
 - Manejo de métodos de pago
 
-## ⚙️ Funcionalidades
+## Funcionalidades
 
 - Se crea un cliente
 - Se registran dos mascotas
@@ -32,7 +32,7 @@ Este sistema simula la gestión básica de un hospital veterinario, incluyendo:
 
 ## 🧱 Estructura del Proyecto
 /src
-└── main.py
+├── main.py
 
 
 
