@@ -102,9 +102,26 @@ if __name__ == "__main__":
     cliente = Cliente("Ana", "456", "300")
     mascota = Mascota("Firulais", "Perro", 5, 20)
 
+    # 🔹 NUEVO: segunda mascota
+    mascota2 = Mascota("Michi", "Gato", 3, 5)
+
     cliente.agregar_mascota(mascota)
+    cliente.agregar_mascota(mascota2)
+
+    # 🔹 NUEVO: uso del veterinario
+    print(vet.atender_mascota(mascota))
 
     consulta = Consulta(mascota, vet, "Dolor abdominal")
     consulta.crear_tratamiento("Suero", 15000, 1)
 
-    Factura(consulta).pagar(PagoTarjeta())
+    # 🔹 NUEVO: segundo tratamiento
+    consulta.crear_tratamiento("Medicamento", 20000, 3)
+
+    # 🔹 NUEVO: una sola factura para cambiar método de pago
+    factura = Factura(consulta)
+
+    factura.pagar(PagoTarjeta())
+
+    print("\nCambiando método de pago...\n")
+
+    factura.pagar(PagoEfectivo())
