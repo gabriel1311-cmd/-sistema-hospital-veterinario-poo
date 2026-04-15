@@ -31,11 +31,7 @@ Este sistema simula la gestión básica de un hospital veterinario, incluyendo:
 - Se cambia el método de pago y se prueba nuevamente
 
 ## 🧱 Estructura del Proyecto
-/src
-├── main.py
-
-
-
+main.py
 ## 🧠 Conceptos de POO Aplicados
 
 - **Encapsulamiento:** uso de atributos privados y métodos públicos
